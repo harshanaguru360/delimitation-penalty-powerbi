@@ -1,0 +1,13 @@
+# Power BI working files (the .pbix can be large; commit deliberately if you want
+# it tracked, otherwise share via release). Screenshots are kept.
+*.pbix.tmp
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

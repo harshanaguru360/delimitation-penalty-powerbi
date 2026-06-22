@@ -1,0 +1,38 @@
+state,region,pop_1971,pop_2011,pop_growth_mult,tfr_nfhs4_2015_16,tfr_nfhs5_2019_21,tfr_change,below_replacement,current_ls_seats,proposed_ls_seats,seat_change,pct_seat_change,source_proposed
+Uttar Pradesh,Hindi-belt,83849775,199581477,2.38,2.7,2.4,-0.3,No,80,89,9,11.2,PRS-cited
+Maharashtra,West,50412240,112372972,2.23,1.9,1.7,-0.2,Yes,48,51,3,6.2,computed
+Bihar,Hindi-belt,42126800,103804630,2.46,3.4,3.0,-0.4,No,40,46,6,15.0,PRS-cited
+West Bengal,East,44312017,91347736,2.06,1.8,1.6,-0.2,Yes,42,41,-1,-2.4,computed
+Madhya Pradesh,Hindi-belt,30017180,72597565,2.42,2.3,2.0,-0.3,Yes,29,32,3,10.3,PRS-cited
+Tamil Nadu,South,41199170,72138958,1.75,1.7,1.8,0.1,Yes,39,32,-7,-17.9,PRS-cited
+Rajasthan,Hindi-belt,25765810,68621012,2.66,2.4,2.0,-0.4,Yes,25,30,5,20.0,PRS-cited
+Karnataka,South,29299015,61130704,2.09,1.8,1.7,-0.1,Yes,28,28,0,0.0,computed
+Gujarat,West,26697488,60383628,2.26,2.0,1.9,-0.1,Yes,26,27,1,3.8,computed
+Andhra Pradesh,South,27800000,49386799,1.78,1.8,1.7,-0.1,Yes,25,21,-4,-16.0,PRS-cited
+Odisha,East,21944625,41947358,1.91,2.1,1.8,-0.3,Yes,21,19,-2,-9.5,PRS-cited
+Telangana,South,15702710,35193978,2.24,1.8,1.8,0.0,Yes,17,16,-1,-5.9,computed
+Kerala,South,21347300,33387677,1.56,1.6,1.8,0.2,Yes,20,15,-5,-25.0,PRS-cited
+Jharkhand,East,14227493,32988134,2.32,2.6,2.3,-0.3,No,14,15,1,7.1,computed
+Assam,Northeast,14625157,31169272,2.13,2.2,1.9,-0.3,Yes,14,14,0,0.0,computed
+Punjab,North,13551069,27704236,2.04,1.6,1.6,0.0,Yes,13,12,-1,-7.7,computed
+Haryana,North,10036430,25753081,2.57,2.1,1.9,-0.2,Yes,10,12,2,20.0,computed
+Chhattisgarh,Hindi-belt,11637800,25540196,2.19,2.2,1.8,-0.4,Yes,11,11,0,0.0,computed
+Delhi,UT,4066400,16753235,4.12,1.8,1.6,-0.2,Yes,7,7,0,0.0,computed
+Jammu and Kashmir,UT,4616632,12548926,2.72,2.0,1.4,-0.6,Yes,5,5,0,0.0,computed
+Uttarakhand,Hindi-belt,4493800,10116752,2.25,2.1,1.9,-0.2,Yes,5,5,0,0.0,computed
+Himachal Pradesh,North,3460434,6856509,1.98,1.9,1.7,-0.2,Yes,4,3,-1,-25.0,computed
+Tripura,Northeast,1556342,3671032,2.36,1.7,1.7,0.0,Yes,2,2,0,0.0,computed
+Meghalaya,Northeast,1011699,2964007,2.93,3.0,2.9,-0.1,No,2,1,-1,-50.0,computed
+Manipur,Northeast,1073509,2721756,2.54,2.6,2.2,-0.4,No,2,1,-1,-50.0,computed
+Nagaland,Northeast,516110,1980602,3.84,2.7,1.7,-1.0,Yes,1,1,0,0.0,computed
+Goa,West,795997,1457723,1.83,1.7,1.3,-0.4,Yes,2,1,-1,-50.0,computed
+Arunachal Pradesh,Northeast,468885,1382611,2.95,2.1,1.8,-0.3,Yes,2,1,-1,-50.0,computed
+Puducherry,UT,472836,1244464,2.63,1.7,1.5,-0.2,Yes,1,1,0,0.0,computed
+Mizoram,Northeast,332190,1091014,3.28,2.3,1.9,-0.4,Yes,1,1,0,0.0,computed
+Chandigarh,UT,257100,1054686,4.1,1.6,1.4,-0.2,Yes,1,1,0,0.0,computed
+Sikkim,Northeast,210205,607688,2.89,1.2,1.1,-0.1,Yes,1,1,0,0.0,computed
+Andaman & Nicobar,UT,115874,379944,3.28,1.5,1.3,-0.2,Yes,1,1,0,0.0,computed
+Dadra & Nagar Hav.,UT,74880,342853,4.58,2.3,1.8,-0.5,Yes,1,1,0,0.0,computed
+Ladakh,UT,0,274289,,2.3,1.3,-1.0,Yes,1,1,0,0.0,computed
+Daman and Diu,UT,63000,242911,3.86,1.8,1.8,0.0,Yes,1,1,0,0.0,computed
+Lakshadweep,UT,32900,64429,1.96,1.8,1.4,-0.4,Yes,1,1,0,0.0,computed
